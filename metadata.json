@@ -1,0 +1,7 @@
+{
+  "name": "Copy of VinoMadrid Expert",
+  "description": "An AI-powered wine assistant that analyzes labels to provide regional context, Madrid travel logistics, and pairing advice.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
